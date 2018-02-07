@@ -17,4 +17,10 @@
 int a = 5, b = 0, c; 
 c = a / b; // incorrect, divided by zero
 ```
+
+## Logical Errors
+* Usually caused by incorrect sequence of statements
+* Very difficult to find logical errors because the code will compile and run but will produce incorrect results
+* **Most Commonly Due to an incorrect boolean expression**
+
 More Info: [https://www.geeksforgeeks.org/errors-in-cc/](https://www.geeksforgeeks.org/errors-in-cc/)
